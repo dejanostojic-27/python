@@ -1,0 +1,26 @@
+[
+    {
+        "name": "dejan ostojic",
+        "age": 22,
+        "height": 178,
+        "gender": "male"
+    },
+    {
+        "name": "ilija ostojic",
+        "age": 12,
+        "height": 150,
+        "gender": "male"
+    },
+    {
+        "name": "mina ostojic",
+        "age": 18,
+        "height": 180,
+        "gender": "female"
+    },
+    {
+        "name": "mina ostojic",
+        "age": 18,
+        "height": 180,
+        "gender": "female"
+    }
+]
