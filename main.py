@@ -1,6 +1,6 @@
 #import json
 
-from methods import load_file,save_file
+from methods import *
 
 
 data = load_file("data/user.json")
@@ -14,6 +14,8 @@ data.append({
 
 save_file('data/user.json',data)
 
+empty_file('data/user.json')
+delete_file('data/user.json')
 
 
 '''
