@@ -1,0 +1,52 @@
+[
+  {
+    "name": "hleb",
+    "price": 60,
+    "amount": 12
+  },
+  {
+    "name": "jogurt",
+    "price": 90,
+    "amount": 5
+  },
+  {
+    "name": "sir",
+    "price": 350,
+    "amount": 8
+  },
+  {
+    "name": "puter",
+    "price": 280,
+    "amount": 3
+  },
+  {
+    "name": "jaja",
+    "price": 180,
+    "amount": 20
+  },
+  {
+    "name": "sok",
+    "price": 150,
+    "amount": 7
+  },
+  {
+    "name": "voda",
+    "price": 50,
+    "amount": 15
+  },
+  {
+    "name": "kafa",
+    "price": 400,
+    "amount": 2
+  },
+  {
+    "name": "secer",
+    "price": 100,
+    "amount": 10
+  },
+  {
+    "name": "brasno",
+    "price": 70,
+    "amount": 18
+  }
+]

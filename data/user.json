@@ -17,10 +17,10 @@
         "height": 180,
         "gender": "female"
     },
+
     {
-        "name": "mina ostojic",
+        "name": "pera peric",
         "age": 18,
-        "height": 180,
-        "gender": "female"
+        "height": 180
     }
 ]
