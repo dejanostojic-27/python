@@ -1,0 +1,20 @@
+git status -> proverava da li je nas projekat povezan sa gitom
+
+git init -> povezuje instalira git u tom odredjenom folderu
+
+branch -> grana, glavna grana(main/master) 
+		sporedne grane -> chat,dizajn..
+
+
+commit -> verzija
+
+git add -> dodati fajlove u nasu verziju
+
+
+untracked files -> fajl postoji u tom folderu ali nije dodat git
+
+tracked files-> fajl koji se prati svaka promena
+
+=============================
+
+
